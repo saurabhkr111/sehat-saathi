@@ -115,13 +115,7 @@ Instead of relying entirely on manual interactions, Sehat Saathi integrates voic
 
 ---
 
-## 🚀 Live Deployment
 
-| Component | URL |
-|---|---|
-| 🌐 Frontend | https://sehat-saathi-ecru.vercel.app/login |
-| ⚙️ Backend | https://sehat-saathi-5o7w.onrender.com/ |
-| 📚 API Documentation | https://sehat-saathi-5o7w.onrender.com/docs |
 
 ---
 
