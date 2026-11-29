@@ -2,9 +2,9 @@
 
 > Your personal healthcare companion to manage medicines, track daily doses, and interact with healthcare reminders using voice.
 
-🌐 **Live Application:** https://sehat-saathi-ecru.vercel.app/login
+🌐 **Live Application:** https://sehat-saathi-ecru.vercel.app/
 
-🔗 **Backend API:** https://sehat-saathi-5o7w.onrender.com/
+🔗 **Backend API:** https://sehat-saathi-1-9fvf.onrender.com
 
 ---
 
